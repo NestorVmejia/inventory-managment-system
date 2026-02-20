@@ -1,24 +1,19 @@
 {
     "productos": {
-        "jogger": {
-            "precio_compra": 150.0,
-            "precio_venta": 299.95,
-            "cantidad": 8
-        },
-        "sudadera": {
-            "precio_compra": 200.0,
-            "precio_venta": 399.99,
-            "cantidad": 10
+        "karlas": {
+            "precio_compra": 0.8,
+            "precio_venta": 2.0,
+            "cantidad": 0
         }
     },
     "ventas": [
         {
-            "producto": "jogger",
-            "cantidad": 2,
-            "precio_compra": 150.0,
-            "precio_venta": 299.95,
-            "total": 599.9,
-            "ganancia": 299.9
+            "producto": "karlas",
+            "cantidad": 60,
+            "precio_compra": 0.8,
+            "precio_venta": 2.0,
+            "total": 120.0,
+            "ganancia": 72.0
         }
     ]
 }
